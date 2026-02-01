@@ -1,0 +1,33 @@
+.background-layout {
+    position: relative;
+    min-height: 100vh;
+    width: 100%;
+    background-color: #111;
+    /* Dark background base */
+    overflow: hidden;
+}
+
+.background-pattern {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Simple placeholder pattern matching the dark vibe */
+    background-image:
+        radial-gradient(#333 1px, transparent 1px),
+        radial-gradient(#333 1px, transparent 1px);
+    background-size: 20px 20px;
+    background-position: 0 0, 10px 10px;
+    opacity: 0.3;
+    z-index: 0;
+}
+
+.content-layer {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 50px;
+}

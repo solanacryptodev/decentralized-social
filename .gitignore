@@ -1,0 +1,9 @@
+node_modules
+dist
+src-tauri/target
+src-tauri/target-rust-analyzer
+src-tauri/test_output.txt
+src-tauri/test_output_*.txt
+src-tauri/gen/schemas
+.vscode
+pnpm-lock.yaml

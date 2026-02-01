@@ -1,0 +1,52 @@
+.app-header {
+    width: 100%;
+    max-width: 1000px;
+    /* Keep it aligned with containers */
+    margin-top: 20px;
+    background-color: #000;
+    border-radius: 15px;
+    /* Slightly rounded as seen in image top bar */
+    padding: 15px 20px;
+    display: flex;
+    justify-content: flex-end;
+    /* Buttons on right */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.header-content {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.wallet-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.wallet-btn {
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    color: white;
+    font-family: inherit;
+    transition: transform 0.1s ease;
+}
+
+.wallet-btn:active {
+    transform: scale(0.95);
+}
+
+.metamask {
+    background-color: #e2761b;
+    /* Metamask orangeish */
+}
+
+.phantom {
+    background-color: #ab9fff;
+    /* Phantom purpleish - adjusting to match image bright purple */
+    background: linear-gradient(90deg, #aa00ff 0%, #d500f9 100%);
+}

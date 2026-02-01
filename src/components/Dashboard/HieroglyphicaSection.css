@@ -1,0 +1,61 @@
+.hieroglyphica-section {
+    background-color: var(--hieroglyphica-bg);
+    /* Red */
+    /* Gradient overlay to match image slightly */
+    background: linear-gradient(180deg, #f44336 0%, #d32f2f 100%);
+    color: #000;
+    display: flex;
+    flex-direction: column;
+}
+
+.items-row {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0 50px;
+    position: relative;
+}
+
+.hiero-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.image-container {
+    border: 2px solid #000;
+}
+
+.star-rating {
+    position: relative;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.star-icon {
+    width: 100%;
+    height: 100%;
+    color: #ff9800;
+    /* Orange star */
+    stroke: black;
+    stroke-width: 1px;
+    /* Normally SVG fill needs work, but this simple path works */
+}
+
+.star-number {
+    position: absolute;
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: black;
+    z-index: 1;
+}
+
+.arrow-indicator-hiero {
+    position: absolute;
+    right: -15px;
+    top: 50%;
+    transform: translateY(-50%);
+}

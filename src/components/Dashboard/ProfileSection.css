@@ -1,0 +1,112 @@
+.dashboard-section {
+    width: 100%;
+    max-width: 1000px;
+    border-radius: 12px;
+    margin-top: 20px;
+    padding: 15px 30px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    position: relative;
+}
+
+.profile-section {
+    background-color: var(--profile-bg);
+    color: #000;
+    display: flex;
+    flex-direction: column;
+}
+
+.section-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.section-header h2 {
+    margin: 0;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.profile-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.action-column {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.action-btn {
+    background-color: var(--profile-inner-bg);
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    /* Slightly squared like image */
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    min-width: 140px;
+    color: #000;
+    transition: opacity 0.2s;
+}
+
+.action-btn:hover {
+    opacity: 0.9;
+}
+
+.stats-column {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.main-stat {
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.sub-stat {
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.arrow-indicator {
+    position: absolute;
+    right: -50px;
+    /* Pull it out of the container visually if needed, but for now inside relative to right column */
+    /* Actually looks like it floats on the far right edge or outside. */
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.action-column.right {
+    position: relative;
+}
+
+/* Specific adjustment for the arrow to match design - it looks like it attaches to a line */
+.arrow-circle {
+    background: black;
+    color: var(--profile-bg);
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    cursor: pointer;
+    position: absolute;
+    right: -45px;
+    /* Offset from the buttons */
+    top: 50%;
+    transform: translateY(-50%);
+}

@@ -1,0 +1,11 @@
+.image-placeholder {
+    background-color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 4px;
+    overflow: hidden;
+    border: 2px solid #555;
+    color: #888;
+    font-size: 0.8rem;
+}
